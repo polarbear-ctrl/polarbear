@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+openai
+pymilvus
+pymilvus[model]
+PyPDF2
+python-docx
+python-multipart
